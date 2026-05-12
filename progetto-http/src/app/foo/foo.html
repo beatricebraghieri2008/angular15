@@ -1,0 +1,9 @@
+<h2>Basic Request</h2>
+<button type="button" (click)="makeRequest()">Make GET Request</button>
+<button type="button" (click)="makePostRequest()">Make POST Request</button>
+
+@if (loading) {
+    <div>loading...</div>
+}
+
+<pre>{{ data | json }}</pre>
